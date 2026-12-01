@@ -1,0 +1,11 @@
+# Competition data over GitHub's 100 MB file limit: download from HFactory
+*.zip
+x_test_final.csv
+x_Italia.csv
+x_train_final.csv
+
+# Feature caches and outputs written by make_submission.py
+cache/
+*.work/
+submission.csv
+__pycache__/
